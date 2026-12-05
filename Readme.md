@@ -10,8 +10,7 @@ DayPort は予定入力に特化した軽量カレンダーツールです。
 - 予定登録
 - 予定削除
 - 自動保存
-- ICSファイル出力
-- Outlook / Google Calendar連携
+- ICSファイル出力（Outlook / Google Calendar対応）
 
 ## 使い方
 
