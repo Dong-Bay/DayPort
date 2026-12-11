@@ -584,7 +584,7 @@ Public Class MainForm
 				If moment.DayOfWeek = DayOfWeek.Monday And day > 7 And day < 15 And year >= 2000 Then IsHoliday = "成人の日" : Exit Function
 				' 振り替え休日は 1973年4月に施行
 				' 月曜日の場合、前日が休日かどうかを再帰で判定する
-				If moment.DayOfWeek = DayOfWeek.Monday And year >= 1974 Then If IsHoliday(moment.AddDays(-1)) <> "" And IsHoliday(moment.AddDays(-1)) <> "閉庁" Then IsHoliday = "振替休日"
+				If moment.DayOfWeek = DayOfWeek.Monday And year >= 1974 Then If IsHoliday(moment.AddDays(-1)) <> "" And IsHoliday(moment.AddDays(-1)) <> "閉庁期間" Then IsHoliday = "振替休日"
 			Case 2
 				' 建国記念の日 2/11 1967年より
 				If day = 11 And year >= 1967 Then IsHoliday = "建国記念の日" : Exit Function
