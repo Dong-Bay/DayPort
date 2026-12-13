@@ -104,7 +104,20 @@
     <Import Include="System.Threading.Tasks" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DayPortDateHelper.vb" />
     <Compile Include="DayPortEvent.vb" />
+    <Compile Include="PayDayControl.Designer.vb">
+      <DependentUpon>PayDayControl.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PayDayControl.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ScheduleControl.Designer.vb">
+      <DependentUpon>ScheduleControl.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ScheduleControl.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="MainForm.vb">
       <SubType>Form</SubType>
     </Compile>
@@ -129,8 +142,20 @@
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
     <Compile Include="Settings.vb" />
+    <Compile Include="WarekiControl.Designer.vb">
+      <DependentUpon>WarekiControl.vb</DependentUpon>
+    </Compile>
+    <Compile Include="WarekiControl.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="PayDayControl.resx">
+      <DependentUpon>PayDayControl.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ScheduleControl.resx">
+      <DependentUpon>ScheduleControl.vb</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="MainForm.resx">
       <DependentUpon>MainForm.vb</DependentUpon>
     </EmbeddedResource>
@@ -139,6 +164,9 @@
       <LastGenOutput>Resources.Designer.vb</LastGenOutput>
       <CustomToolNamespace>My.Resources</CustomToolNamespace>
       <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WarekiControl.resx">
+      <DependentUpon>WarekiControl.vb</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
